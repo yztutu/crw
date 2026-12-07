@@ -2,6 +2,14 @@
 
 All notable changes to CRW are documented here.
 
+## [0.54.2](https://github.com/fastcrw/crw/compare/v0.54.1...v0.54.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **core:** keep redirect DNS lookups off the async workers ([79eabb0](https://github.com/fastcrw/crw/commit/79eabb0c5036395bcad7da1a79d8d01d31655ac2))
+* **renderer:** give a busy page's DOM read the time the request has ([ab8b8a0](https://github.com/fastcrw/crw/commit/ab8b8a037000f4351ca3871def442e55a2960513))
+
 ## [0.54.1](https://github.com/fastcrw/crw/compare/v0.54.0...v0.54.1) (2026-12-06)
 
 
